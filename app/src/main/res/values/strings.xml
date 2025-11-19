@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TreshAI - AI Emotional Chat</string>
+    <string name="chat_hint">Ketik pesan Anda...</string>
+    <string name="mood_tracker_title">Mood Tracker</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="send_message">Kirim pesan</string>
+    <string name="loading">Loading...</string>
+    <string name="error_network">Terjadi kesalahan jaringan</string>
+    <string name="clear_chat_title">Hapus Chat</string>
+    <string name="clear_chat_message">Apakah Anda yakin ingin menghapus semua percakapan?</string>
+    <string name="delete">Hapus</string>
+    <string name="cancel">Batal</string>
+</resources>

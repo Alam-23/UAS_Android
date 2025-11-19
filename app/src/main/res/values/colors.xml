@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors -->
+    <color name="primary">#6750A4</color>
+    <color name="primary_light">#E6DEFF</color>
+    <color name="secondary">#625B71</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface">#FFFBFE</color>
+    <color name="surface_variant">#E7E0EC</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#49454F</color>
+    
+    <!-- Mood Colors -->
+    <color name="mood_happy">#4CAF50</color>
+    <color name="mood_sad">#2196F3</color>
+    <color name="mood_angry">#F44336</color>
+    <color name="mood_anxious">#FF9800</color>
+    <color name="mood_tired">#9C27B0</color>
+    <color name="mood_confused">#607D8B</color>
+</resources>
